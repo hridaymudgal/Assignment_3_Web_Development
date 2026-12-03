@@ -1,0 +1,154 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: whitesmoke;
+  color: black;
+}
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1.2rem 5%;
+  background-color: midnightblue;
+  color: white;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+.logo {
+  font-size: 1.5rem;
+  font-weight: 700;
+}
+
+.nav-links {
+  display: flex;
+  gap: 2rem;
+}
+
+.nav-links a {
+  color:white;
+  font-weight: 500;
+}
+
+.hero {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 5rem 5%;
+  background-color: whitesmoke;
+}
+
+.hero-text h1 {
+  font-size: 3rem;
+  font-weight: 700;
+  margin-bottom: 1rem;
+}
+
+.hero-text p {
+  font-size: 1.2rem;
+  color: darkcyan;
+}
+
+.avatar-placeholder {
+  width: 360px;
+  height: 360px;
+  background: navy;
+  border-radius: 90%;
+}
+
+.about, .skills, .projects, .contact {
+  padding: 4rem 5%;
+  text-align: center;
+}
+
+.about h2, .skills h2, .projects h2, .contact h2 {
+  font-size: 2rem;
+  margin-bottom: 1.5rem;
+  color: darkblue;
+}
+
+.about p {
+  max-width: 800px;
+  margin: 0 auto;
+  font-size: 1.1rem;
+  color: darkgreen;
+}
+
+.skills-grid, .projects-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 2rem;
+  margin-top: 2rem;
+}
+
+.skill-card, .project-card {
+  background: white;
+  padding: 2rem;
+  border-radius: 12px;
+}
+
+.skill-card h3, .project-card h3 {
+  color: brown;
+  margin-bottom: 0.5rem;
+}
+
+.contact-form {
+  max-width: 500px;
+  margin: 0 auto;
+  background: white;
+  padding: 2.5rem;
+  border-radius: 12px;
+  text-align: left;
+}
+
+.contact-form label {
+  display: block;
+  margin-bottom: 0.5rem;
+  font-weight: 600;
+  color: grey;
+}
+
+.contact-form input, .contact-form textarea {
+  width: 100%;
+  padding: 0.8rem;
+  margin-bottom: 1.2rem;
+  border: 1px solid wheat;
+}
+
+.contact-form button {
+  width: 100%;
+  padding: 0.8rem;
+  background-color: blueviolet;
+  color: white;
+  font-weight: 600;
+}
+
+
+footer {
+  background-color: darkblue;
+  color: white;
+  text-align: center;
+  padding: 2rem 5%;
+}
+
+@media (max-width: 1080px) {
+  .hero {
+    flex-direction: column;
+    text-align: center;
+    gap: 2rem;
+  }
+
+  .nav-links {
+    display: none;
+  }
+
+  .hero-text h1 {
+    font-size: 2.2rem;
+  }
+}
